@@ -1,0 +1,1 @@
+export default function Logo(){return <div className="flex items-center gap-3"><div className="grid h-11 w-11 place-items-center rounded-xl bg-gradient-to-br from-red-600 to-black border border-red-500/50 shadow-redglow font-black italic">GB</div><div className="font-black tracking-tight text-xl"><span>GAME</span><span className="redtext">BOOK</span></div></div>}
